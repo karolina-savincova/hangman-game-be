@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import * as cdk from 'aws-cdk-lib/core';
-import { HangmanGameBeStack } from '../lib/hangman-game-be-stack';
+import { HangmanGameBeStack } from '../lib/hangman-game-be-stack.js';
 
 const app = new cdk.App();
 new HangmanGameBeStack(app, 'HangmanGameBeStack', {
