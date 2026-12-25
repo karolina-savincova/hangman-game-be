@@ -13,7 +13,9 @@
   "scripts": {
     "build": "npx tsc",
     "watch": "npx tsc -w",
-    "cdk": "cdk",
+    "cdk:synth": "npx cdk synth",
+    "cdk:diff": "npx cdk diff --app cdk.out",
+    "cdk:deploy": "npx cdk deploy --all --app cdk.out",
     "compile:check": "npx tsc --noEmit",
     "format:check": "npx prettier --check .",
     "format:fix": "npx prettier --write .",
